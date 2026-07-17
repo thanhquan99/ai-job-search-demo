@@ -19,6 +19,10 @@ private.
 
 ▶️ **[Watch the demo (`assets/video/demo.mp4`)](assets/video/demo.mp4)** — or click the preview below:
 
+
+https://github.com/user-attachments/assets/484784ae-93d7-4016-8bcc-459e7e8b41bd
+
+
 [![AI Job Search demo — click to watch](assets/screenshots/workflow-live.png)](assets/video/demo.mp4)
 
 <!--
