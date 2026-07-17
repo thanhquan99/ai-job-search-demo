@@ -17,19 +17,7 @@ private.
 
 > **Watch the agent take a real CV from upload → extraction → multi-source search → scored matches.**
 
-▶️ **[Watch the demo (`assets/video/demo.mp4`)](assets/video/demo.mp4)** — or click the preview below:
-
-
 https://github.com/user-attachments/assets/484784ae-93d7-4016-8bcc-459e7e8b41bd
-
-
-[![AI Job Search demo — click to watch](assets/screenshots/workflow-live.png)](assets/video/demo.mp4)
-
-<!--
-  For a native inline player on GitHub: open this README on GitHub in edit mode,
-  drag-and-drop assets/video/demo.mp4 into this section, and GitHub replaces the
-  thumbnail above with an embedded <video> player.
--->
 
 <sub>⏱ ~4 min · silent screen recording · 1440p</sub>
 
